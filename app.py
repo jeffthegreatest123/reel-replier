@@ -10,7 +10,7 @@ def main():
     reply = generate_reply(summary)
 
     print("Summary:", summary)
-    print("Reply:", reply)
+    print("Auto-reply:", reply)
 
 if __name__ == "__main__":
     main()
