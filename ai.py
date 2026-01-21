@@ -3,7 +3,7 @@ def summarize_reel(reel):
     Generate a short natural language summary of a reel.
     """
     caption = reel.get("caption", "")
-    return f"The reel shows a funny moment where {caption}."
+    return f"The reel captures a moment where where {caption}."
 
 def generate_reply(summary):
     """
