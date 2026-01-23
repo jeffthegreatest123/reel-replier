@@ -1,4 +1,4 @@
-def fetch_latest_reel():
+def fetch_latest_reel(user_id=None):
     """
     Fetch the most recent reel sent via DM.
     """
