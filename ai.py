@@ -1,3 +1,5 @@
+import os
+API_KEY = os.getenv("DEEPSPOKE_API_KEY")
 def summarize_reel(reel):
     """
     Generate a short natural language summary of a reel.
