@@ -14,3 +14,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+def should_reply(summary):
+    return len(summary) > 0
