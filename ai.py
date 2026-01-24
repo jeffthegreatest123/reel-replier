@@ -2,7 +2,7 @@ import os
 API_KEY = os.getenv("DEEPSPOKE_API_KEY")
 def summarize_reel(reel):
     """
-    Generate a short natural language summary of a reel.
+    Generate a concise natural language summary of a reel.
     """
     caption = reel.get("caption", "")
     return f"The reel captures a moment where where {caption}."
