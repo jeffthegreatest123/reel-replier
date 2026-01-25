@@ -12,5 +12,5 @@ def generate_reply(summary):
     Generate a short, context-aware reply based on the summary.
     """
     if "funny" in summary.lower():
-        return "ok that was actually pretty funny"
+        return "lmao that was good"
     return "lol"
